@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Login System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Secure Login System</h1>
+    <p>Welcome! Protect your data using modern encryption and CAPTCHA.</p>
+    <a href="{{ url_for('register') }}" class="btn">Register</a>
+    <a href="{{ url_for('login') }}" class="btn">Login</a>
+  </div>
+</body>
+</html>

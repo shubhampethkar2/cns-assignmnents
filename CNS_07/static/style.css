@@ -1,0 +1,52 @@
+body {
+  background: #f3f5f9;
+  font-family: "Segoe UI", Arial;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 380px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+h1, h2 {
+  text-align: center;
+  color: #1e40af;
+}
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-top: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 8px;
+}
+a { color: #2563eb; text-decoration: none; }

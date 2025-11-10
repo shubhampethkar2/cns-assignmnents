@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+    <form method="post">
+      <label>Username:</label>
+      <input type="text" name="username" required>
+
+      <label>Password:</label>
+      <input type="password" name="password" required>
+
+      <label>CAPTCHA: Solve {{ captcha_q }}</label>
+      <input type="text" name="captcha" required>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+    <p><a href="{{ url_for('register') }}">New user? Register here</a></p>
+  </div>
+  {% if msg %}
+  <script>alert("{{ msg }}");</script>
+  {% endif %}
+</body>
+</html>
